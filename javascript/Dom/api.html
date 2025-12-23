@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM APIs in JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .demo {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .output {
+            background-color: #f9f9f9;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #007bff;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM APIs in JavaScript - Learning Examples</h1>
+
+    <div class="demo">
+        <h2>1. Document API</h2>
+        <button id="docBtn">Test Document APIs</button>
+        <div id="docOutput" class="output">Document API results will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>2. Element API</h2>
+        <button id="elemBtn">Test Element APIs</button>
+        <div id="elemOutput" class="output">Element API results will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>3. Node API</h2>
+        <button id="nodeBtn">Test Node APIs</button>
+        <div id="nodeOutput" class="output">Node API results will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>4. Web APIs (DOM-related)</h2>
+        <button id="webBtn">Test Web APIs</button>
+        <div id="webOutput" class="output">Web API results will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>5. CSSOM API</h2>
+        <button id="cssBtn">Test CSSOM APIs</button>
+        <div id="cssOutput" class="output">CSSOM API results will appear here</div>
+    </div>
+
+    <div id="dynamicContainer">
+        <p id="testPara">This is a test paragraph for API demonstrations.</p>
+        <ul id="testList">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ul>
+    </div>
+
+    <script src="api.js"></script>
+</body>
+</html>

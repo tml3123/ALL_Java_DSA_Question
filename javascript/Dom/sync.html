@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synchronous DOM Operations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .demo {
+            margin: 20px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .output {
+            background-color: #f0f0f0;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Synchronous DOM Operations - How It Works</h1>
+
+    <div class="demo">
+        <h2>Demo 1: Basic Synchronous Operations</h2>
+        <button id="syncBtn1">Run Sync Operations</button>
+        <div id="output1" class="output">Output will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>Demo 2: Sequential DOM Manipulations</h2>
+        <button id="syncBtn2">Run Sequential Changes</button>
+        <div id="output2" class="output">Output will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>Demo 3: Synchronous vs Asynchronous (setTimeout)</h2>
+        <button id="syncBtn3">Run Sync vs Async</button>
+        <div id="output3" class="output">Output will appear here</div>
+    </div>
+
+    <div class="demo">
+        <h2>Demo 4: Blocking Operations</h2>
+        <button id="syncBtn4">Run Blocking Code</button>
+        <div id="output4" class="output">Output will appear here</div>
+    </div>
+
+    <script src="sync.js"></script>
+</body>
+</html>
